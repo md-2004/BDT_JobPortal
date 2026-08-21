@@ -1,0 +1,28 @@
+Table 1 CSV
+Product Name: Atomo-002,Product Code: 200018,Batch No.: V20025A
+Stability Protocol No.:,Mfg. Date: Sep 2022,Exp. Date: NA
+Specification No.: ;,Shelf life: NA,Batch Size: 0.205 million Capsules
+Storage Conditions: 40°C +2°C/75%RH +5% RH,Stability Charged Date: 01 Nov 2022,| API Manufacturer:
+API Batch No.:,Pack Style & Pack size: HDPE pack of 30’s count,
+"Packing Details: HDPE Bottle 40 CC/33 MM Neck DBS50, 33 MM SAF CAP IIIA DC11",,
+
+Table 2 CSV
+Unnamed: 0,Unnamed: 1,Unnamed: 2,Unnamed: 3,Accelerated,Stability Study,Unnamed: 4,Unnamed: 5
+Test Specification,,,,,,,
+,,Initial,,1 Month,"3"" Month",,"6"" Month"
+"White opaque body, white opaque cap, size ‘4’ hard gelatin",,,,,,,
+Description capsule imprinted with ‘381’ on,cap and “10” on body in,Complies,,Complies,Complies,,Complies
+"black ink, filled with white to off white powder.",,,,,,,
+Water content (by KF) | Not more than 12.0%,,7.6%,,8.0%,7.9%,,8.2%
+Not less than 80% (Q) of the labeled,Mean,97%,,100%,97%,,98%
+. . amount of | Atomo-002,is % RSD,2.4%,,2.2%,0.6%,,1.2%
+Dissolution (by HPLC) | dissolved in 30 min.,Range,95% to 101%,|,97% to 103%,| 97%to98%,|,97% to 100%
+|,"Si, S2 or S3",S;,,S;,S;,,S;
+Not less than 90.0 % and not more than 110.0% of the labeled,,;,,‘,és,,‘
+Assay (by HPLC) amount of Atomo-002,stated on the label.,100.4%,,98.8%,99.3%,,98.8%
+Desmethyl Atomo-002,Not more than 0.3%,0.037%,,0.036%,0.036%,,0.037%
+Atomo-002 N-amide,Not more than 0.2%,ND,,ND,ND,,ND
+Organic Impurities,,,,,,,
+(by HPLC) Any individual unspecified,degradation Notions tan 0.2%,BOL,,BOL,BQL,,BOL
+product,,,,,,,
+Total impurities,Not more than 1.0%,0.037%,,0.036%,0.036%,,0.037%
